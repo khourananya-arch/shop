@@ -1,0 +1,369 @@
+/* general-setting */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/** fonts **/
+@font-face {
+    font-family: yekanbakh;
+    src: url(font/YekanBakhFaNum-Regular.woff2);
+}
+
+@font-face {
+    font-family: iranian-sans;
+    src: url(font/shabnam-font-v5.0.1/Shabnam-Medium.woff);
+}
+
+@font-face {
+    font-family: vazirmatn;
+    src: url(font/vazirfont/Vazirmatn-Medium.woff2);
+}
+
+body {
+    font-family: yekanbakh;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/** header-sticky **/
+
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    padding-top: 15px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 85%;
+    margin: auto;
+    padding-bottom: 15px;
+
+
+}
+
+/* header .logo {
+    width: 17%;
+} */
+
+/* search---box */
+form {
+    /* width: 70%; */
+    flex-grow: 1;
+    margin: 0 15px;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px 50px;
+    background-color: #efeff0;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: iranian-sans;
+}
+
+.search-box i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 3%;
+    color: #6b6b6b;
+    font-size: 18px;
+}
+
+/* membership-shopping cart */
+.header-shopping-sign {
+    /* width: 22%; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+    /* transform: translateY(30%); */
+
+}
+
+.buttons a {
+    font-size: 11px;
+}
+
+.header-shopping-sign .shopping-cart {
+    margin-left: 10px;
+}
+
+.header-shopping-sign i {
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.header-shopping-sign a {
+    font-size: 16px;
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 8px;
+    transition: .5s;
+}
+
+.header-shopping-sign a::after {
+    content: "";
+    background-color: #BC264B;
+    width: 100%;
+    height: 3px;
+    position: absolute;
+    bottom: 0;
+    left: -100%;
+    transition: .4s;
+}
+
+/** navigation **/
+.header-menu {
+    font-family: vazirmatn;
+    position: absolute;
+    right: 23%;
+    bottom: 25%;
+}
+
+.header-menu a {
+    padding: 0 4px;
+    font-size: 14px;
+    color: #8a8a8a;
+}
+
+/********** header-hover-state **********/
+.header-shopping-sign a:hover {
+    color: #474747;
+}
+
+.header-shopping-sign a:hover::after {
+    left: 0;
+}
+
+.header-menu a:hover {
+    color: #BC264B;
+}
+
+/* footer */
+footer {
+    margin-top: 40px;
+    background-color: #F9F9F9;
+}
+
+.footer-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    border-bottom: 1px solid black;
+    color: #8a8a8a;
+    padding: 50px 0;
+
+}
+
+/* .footer-container .logo {
+    width: 20%;
+} */
+
+/* .footer-container .menu,
+.about-us {
+    width: 20%;
+
+} */
+
+.footer-container nav ul {
+    list-style: none;
+}
+
+.footer-container a {
+    padding: 10px 0;
+    transition: .4s;
+}
+
+.footer-container a:hover {
+    color: #3b3b3b;
+}
+
+
+.contact-us h6 {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.footer-container .contact-us a {
+    color: black;
+    font-size: 15px;
+}
+
+.footer-container .contact-us a:hover {
+    color: #8a8a8a;
+}
+
+.footer-container .contact-us p {
+    font-size: 16px;
+    font-weight: 100;
+}
+
+/* __ news-sign __ */
+.news-sign {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 20px;
+    align-items: center;
+    color: #8a8a8a;
+    margin-bottom: 30px;
+
+}
+
+.news-sign .email-box {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.email-box form {
+    display: flex;
+    flex-wrap: wrap;
+
+
+}
+
+#search-box-input {
+    border-radius: 15px;
+    border: none;
+    padding: 0 20px;
+    font-size: 15px;
+}
+
+.news-sign #sumbit-button {
+    background-color: #BC264B;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+}
+
+.news-sign #sumbit-button:hover {
+    background-color: #ED0409;
+}
+
+.news-sign .social-media {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.news-sign .social-media p {
+    padding-left: 40px;
+}
+
+/* __ applications __ */
+.applications {
+    width: 80%;
+    margin: auto;
+    background-color: #F1F1F1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 100px;
+    background-image: url(img/namad/45031.png);
+    background-repeat: no-repeat;
+    background-size: 130px;
+    background-position: center center;
+}
+
+.applications h5 {
+    font-size: 18px;
+}
+
+.applications a {
+    padding: 15px 0;
+}
+
+.end-of-story {
+    text-align: center;
+    color: #b8b6b6;
+    margin-top: 100px;
+    font-size: 14px;
+    padding-bottom: 10px;
+}
+
+/** scroll-up__live-chat__buttons **/
+.scroll-up {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px gray;
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.live-chat {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px gray;
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scroll-up {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    background-color: rgb(245, 245, 245);
+    padding: 20px;
+    transition: .4s;
+}
+
+.scroll-up:hover {
+    background-color: #d8d8d8;
+}
+
+.scroll-up svg,
+.live-chat svg {
+    display: block;
+}
+
+.live-chat {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: #BC264B;
+    transition: .4s;
+    padding: 30px;
+
+}
+
+.live-chat:hover {
+    transform: scale(1.2);
+}
